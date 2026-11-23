@@ -12,6 +12,11 @@
   --font-sans: var(--font-instrument), ui-sans-serif, system-ui, sans-serif;
 }
 
+html,
+body {
+  overflow-x: clip;
+}
+
 html {
   background: var(--color-ink);
   color: #fff;
@@ -123,11 +128,18 @@ body {
   margin: 1rem 0;
 }
 
-/* Hero showcase: drawn on a fixed 680x700 stage, scaled per breakpoint. */
+/* Hero showcase: drawn on a fixed 680x700 stage and scaled to fit.
+   The scale follows the hero's own width (a container query), not the
+   viewport, so scrollbars, zoom or an embedded preview can't push the
+   stage past the edge. */
+.hero {
+  container: hero / inline-size;
+}
 .stage-wrap {
-  --s: 0.47;
+  --s: 0.4;
   width: calc(680px * var(--s));
   height: calc(700px * var(--s));
+  max-width: 100%;
   position: relative;
 }
 .stage {
@@ -139,27 +151,18 @@ body {
   transform: scale(var(--s));
   transform-origin: top left;
 }
-@media (min-width: 400px) {
-  .stage-wrap { --s: 0.52; }
-}
-@media (min-width: 480px) {
-  .stage-wrap { --s: 0.62; }
-}
-@media (min-width: 640px) {
-  .stage-wrap { --s: 0.8; }
-}
-@media (min-width: 768px) {
-  .stage-wrap { --s: 0.9; }
-}
+/* One column (stage under the text): stage at most the hero's width. */
+@container hero (min-width: 300px) { .stage-wrap { --s: 0.44; } }
+@container hero (min-width: 330px) { .stage-wrap { --s: 0.47; } }
+@container hero (min-width: 360px) { .stage-wrap { --s: 0.52; } }
+@container hero (min-width: 430px) { .stage-wrap { --s: 0.62; } }
+@container hero (min-width: 560px) { .stage-wrap { --s: 0.8; } }
+@container hero (min-width: 630px) { .stage-wrap { --s: 0.9; } }
+/* Two columns (lg): text column + 24px gap + stage must fit the hero. */
 @media (min-width: 1024px) {
-  .stage-wrap { --s: 0.66; }
-}
-@media (min-width: 1180px) {
-  .stage-wrap { --s: 0.8; }
-}
-@media (min-width: 1320px) {
-  .stage-wrap { --s: 0.9; }
-}
-@media (min-width: 1440px) {
-  .stage-wrap { --s: 1; }
+  .stage-wrap { --s: 0.6; }
+  @container hero (min-width: 900px) { .stage-wrap { --s: 0.66; } }
+  @container hero (min-width: 1000px) { .stage-wrap { --s: 0.8; } }
+  @container hero (min-width: 1120px) { .stage-wrap { --s: 0.9; } }
+  @container hero (min-width: 1230px) { .stage-wrap { --s: 1; } }
 }

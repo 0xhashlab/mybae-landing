@@ -16,7 +16,7 @@ export default function Home() {
 
       <main className="mx-auto w-full max-w-[1440px] px-5 sm:px-10 lg:px-20">
         {/* Hero */}
-        <section className="grid items-center gap-12 pt-12 sm:pt-16 lg:grid-cols-[minmax(0,1fr)_auto] lg:gap-6 lg:pt-[58px]">
+        <section className="hero grid items-center gap-12 pt-12 sm:pt-16 lg:grid-cols-[minmax(0,1fr)_auto] lg:gap-6 lg:pt-[58px]">
           <div className="max-w-[560px]">
             <p className="text-[11px] font-medium uppercase tracking-[0.2em] text-mist sm:text-[12px]">
               AI companions, for everyone

@@ -17,7 +17,12 @@ const isLegal = (slug: string): slug is LegalSlug => LEGAL_LINKS.some((l) => l.s
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   if (!isLegal(slug)) return {};
-  return { title: `${legalTitle(slug)} — My Bae` };
+  const title = `${legalTitle(slug)} — My Bae`;
+  return {
+    title,
+    alternates: { canonical: `/${slug}/` },
+    openGraph: { title, url: `/${slug}/`, siteName: 'My Bae', type: 'article' },
+  };
 }
 
 export default async function LegalPage({ params }: Props) {
