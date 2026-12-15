@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Last updated: November 23, 2026**
+**Last updated: December 15, 2026**
 
 Welcome to My Bae!
 
@@ -80,11 +80,12 @@ We retain Personal Data only as long as necessary for the purposes described abo
 
 - **Account, profile, companions, conversations, voice messages, call transcripts and gift history** are kept while your account exists, and are deleted when you delete your account (see Section 7).
 - **Purchase and subscription records** are kept after account deletion, no longer linked to your account, for as long as needed for accounting, tax, refund handling, fraud prevention and other legal obligations.
-- **Photos and audio files** stored separately from our database, as well as **backups and server logs**, may persist for a limited period after deletion before they are removed in the ordinary course.
+- **Photos and audio files** you uploaded or that were generated for you are deleted from our storage and content-delivery network when you delete your account. **Backups and server logs** may persist for a limited period after deletion before they are removed in the ordinary course.
+- **Content reports** you send are kept as safety records after account deletion, no longer linked to your account.
 
 ## 7. Deleting Your Account
 
-You can delete your account at any time in the App: go to **Profile → Delete Account Permanently**, then type **DELETE** to confirm. When you delete your account, we permanently delete your account and profile, the companions you created, all matches and chat history, call logs and transcripts, your gift history, your remaining diamonds and your membership. Deletion cannot be undone, and we cannot restore a deleted account.
+You can delete your account at any time in the App: go to **Profile → Delete account**, type **DELETE** and confirm. When you delete your account, we permanently delete your account and profile, the companions you created, all matches, chats and messages, the photos you uploaded and the photos generated for you, voice messages, call logs and transcripts, your gift history, your remaining diamonds and your membership, and you are signed out on every device. Deletion takes effect immediately, cannot be undone, and we cannot restore a deleted account. Signing in again with the same email creates a new, empty account.
 
 **Deleting your account does not cancel a subscription billed by Apple or Google.** Please cancel it in your Apple ID or Google Play account settings to avoid further charges.
 

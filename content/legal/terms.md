@@ -1,6 +1,6 @@
 # Terms of Service
 
-**Last updated: November 23, 2026**
+**Last updated: December 15, 2026**
 
 Welcome to My Bae!
 
@@ -78,6 +78,8 @@ We use automated safeguards and human review to keep the Services safe — for e
 
 We may, at our sole discretion and without prior notice, refuse to generate, remove, or disable access to any User Content or AI Content, including companions you have created, that we believe violates these Terms or our policies, or that may harm users, third parties or BAE Media. We may also limit features, suspend or terminate accounts, and report content or activity to law enforcement or other authorities where appropriate. How to report content, and how we review reports and appeals, is described in our [Complaints Policy](/complaints/).
 
+**Reporting and blocking in the App.** You can report any companion message or photo by tapping the flag next to it (or long-pressing it), and report any character by tapping ••• on its card in Explore or the flag on its profile. Choose a reason — sexual content involving minors, real person or celebrity, hate or harassment, violence, illegal content, or other — and add details if you wish. Reported content is hidden for you straight away and reviewed by our team; reports involving minors are prioritized. You can also hide (block) any character so it never appears in Explore again, and unblock it later in **Profile → Blocked characters**. You can always report content by emailing [hello@mybae.si](mailto:hello@mybae.si).
+
 ## 10. Anti-Human Trafficking & Child Safety Policy
 
 BAE Media LLC maintains a zero-tolerance policy for all forms of human trafficking, slavery, forced labor, sex trafficking, and physical abuse. We are committed to preventing any use of our platform for illegal activities, including the depiction or facilitation of non-consensual sexual content or child sexual abuse material (CSAM).
@@ -92,7 +94,7 @@ All companions on My Bae are fictional and AI-powered; no real individuals are d
 
 Any suspected breach will result in immediate review, content removal, account suspension or termination, and, where required or appropriate, reporting to law enforcement and to the National Center for Missing & Exploited Children (NCMEC).
 
-**Reporting.** If you believe any content or interaction on the Services violates this policy or involves illegal activity, please report it immediately by emailing [hello@mybae.si](mailto:hello@mybae.si). We will review and respond promptly.
+**Reporting.** If you believe any content or interaction on the Services violates this policy or involves illegal activity, please report it immediately — in the App (see Section 9) or by emailing [hello@mybae.si](mailto:hello@mybae.si). We will review and respond promptly.
 
 If you or someone you know is a victim of human trafficking, please contact:
 
