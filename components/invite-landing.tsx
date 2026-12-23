@@ -62,7 +62,7 @@ export function InviteLanding() {
         </p>
       )}
 
-      {code ? (
+      {code && valid ? (
         <div className="mt-6 inline-flex items-center gap-3 rounded-2xl border border-white/10 bg-panel px-5 py-3">
           <span className="text-[12px] uppercase tracking-[0.2em] text-dim">Invite code</span>
           <span className="select-all text-[22px] font-bold tracking-[0.25em] text-white">{code}</span>
@@ -78,7 +78,7 @@ export function InviteLanding() {
             >
               Download on the App Store <ArrowRight className="h-5 w-5" />
             </a>
-            {code ? (
+            {code && valid ? (
               <p className="text-[14px] leading-[1.6] text-mist">
                 Already installed?{' '}
                 <a href={`thdapp://i/${code}`} className="text-white underline underline-offset-2">
@@ -91,8 +91,8 @@ export function InviteLanding() {
         ) : (
           <div className="space-y-4">
             <p className="text-[15px] leading-[1.6] text-mist">
-              The iOS app is coming soon. Join the waitlist — your invite code is saved with your spot, and we&apos;ll
-              email you the moment it&apos;s ready.
+              The iOS app is coming soon. Join the waitlist{code && valid ? ' — your invite code is saved with your spot' : ''}, and
+              we&apos;ll email you the moment it&apos;s ready.
             </p>
             <WaitlistForm inviteCode={valid ? code : null} source="invite" />
           </div>
