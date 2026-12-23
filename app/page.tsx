@@ -2,6 +2,8 @@ import { ArrowRight } from '@/components/icons';
 import { Showcase } from '@/components/showcase';
 import { SiteFooter } from '@/components/site-footer';
 import { SiteHeader } from '@/components/site-header';
+import { WaitlistForm } from '@/components/waitlist-form';
+import { APP_STORE_URL, MAIN_CTA } from '@/lib/launch';
 
 const HIGHLIGHTS = [
   'Discover unique personalities',
@@ -33,19 +35,28 @@ export default function Home() {
               voice conversations.
             </p>
 
-            {/* Download availability: the iOS app isn't live yet, so this is not a link. */}
-            <div className="mt-9 lg:mt-10">
-              <div
-                aria-disabled="true"
-                className="bg-cta inline-flex cursor-default items-center gap-5 rounded-full py-[13px] pl-7 pr-6 shadow-[0_18px_40px_-14px_rgba(255,45,120,0.7)]"
-              >
-                <span className="text-center leading-tight">
-                  <span className="block text-[15px] font-semibold text-white">Download the iOS APP</span>
-                  <span className="block text-[11px] text-white/85">(coming soon)</span>
-                </span>
-                <ArrowRight className="h-5 w-5 text-white" />
-              </div>
-              <p className="mt-4 text-[13px] text-mist">Your next connection is just the beginning.</p>
+            {/* Main call to action: the waitlist until launch (lib/launch.ts,
+                NEXT_PUBLIC_MAIN_CTA=appstore switches to the App Store button). */}
+            <div id="waitlist" className="mt-9 lg:mt-10">
+              {MAIN_CTA === 'appstore' ? (
+                <>
+                  <a
+                    href={APP_STORE_URL}
+                    className="bg-cta inline-flex items-center gap-5 rounded-full py-[13px] pl-7 pr-6 shadow-[0_18px_40px_-14px_rgba(255,45,120,0.7)]"
+                  >
+                    <span className="block text-[15px] font-semibold text-white">Download the iOS APP</span>
+                    <ArrowRight className="h-5 w-5 text-white" />
+                  </a>
+                  <p className="mt-4 text-[13px] text-mist">Your next connection is just the beginning.</p>
+                </>
+              ) : (
+                <>
+                  <p className="mb-4 text-[15px] font-semibold text-white">
+                    The iOS app is coming soon — join the waitlist to be first in.
+                  </p>
+                  <WaitlistForm source="home" />
+                </>
+              )}
             </div>
           </div>
 

@@ -17,6 +17,9 @@ We may update this Policy periodically. If we make significant changes, we will 
 - **Age confirmation:** your confirmation that you are 18 or older, and the time you gave it.
 - **Preferences:** settings you choose in the App, such as conversation tone and pace, match filters (for example, age range) and notification preferences.
 
+- **Waitlist (Website):** if you join the waitlist on our Website, your email address, the name you give (optional), your confirmation that you are 18 or older, an invite code if you arrived through a friend's invite link, and where you came from (campaign tags in the link, the referring page and your browser language). We use it only to tell you when My Bae is available and to understand which channels bring people to the waitlist. To be removed, contact us.
+- **Invites:** if you invite friends or sign up with an invite code, we keep who invited whom, whether an invite reward was given, and a one-way hashed (not readable) copy of the email addresses involved. The hash is kept after an account is deleted, only to stop the same address from receiving an invite reward twice.
+
 ### 1.2 Content you create and share
 
 - **Companions you create:** the name, age, appearance, body type, personality, interests, voice and backstory you choose or write, and any reference photos you upload to shape your companion's look.

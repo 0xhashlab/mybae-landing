@@ -1,0 +1,17 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "AC49GMP78Z.com.baemedia.mybae"
+        ],
+        "components": [
+          {
+            "/": "/i/*",
+            "comment": "Invite links"
+          }
+        ]
+      }
+    ]
+  }
+}
