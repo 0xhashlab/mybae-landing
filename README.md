@@ -12,4 +12,4 @@ Marketing/landing site for the My Bae app (BAE Media LLC), plus the legal pages.
 - Legal pages: Markdown in `content/legal/*.md`, rendered at build time to `/terms`, `/privacy`, `/complaints`, `/underage`. Edit the Markdown to change the text.
 - Images: `public/images/` (logo derived from the app's `assets/images/brand/my-bae-logo.png`; Kenji from the app's assets).
 
-Not deployed and no domain connected yet.
+Live at https://mybae.si — Vercel deploys every push to `main`.
